@@ -1,1 +1,5 @@
-Welcome to the JavaScript- wiki!
+1. 
+2. 
+3. 
+4. 
+
